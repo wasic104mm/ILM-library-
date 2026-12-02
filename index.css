@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-cream text-emerald-deep font-body; }
+.pattern {
+  background-color: #06352b;
+  background-image: radial-gradient(circle at center, rgba(201,165,74,.18) 1.5px, transparent 2px),
+    radial-gradient(circle at center, rgba(201,165,74,.10) 1px, transparent 1.5px);
+  background-size: 34px 34px, 17px 17px;
+  background-position: 0 0, 8px 8px;
+}
+.btn { @apply rounded-md px-4 py-2 text-sm font-semibold transition active:scale-95; }
+.btn-gold { @apply btn bg-gold text-emerald-deep hover:bg-gold-light; }
+.btn-line { @apply btn border border-gold text-gold hover:bg-gold/10; }
+.input { @apply w-full rounded-md border border-gold/50 bg-cream px-3 py-2 text-base text-emerald-deep outline-none focus:border-emerald-soft focus:ring-2 focus:ring-gold/60; }
